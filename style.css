@@ -1,0 +1,217 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* Dark Background */
+body {
+    min-height: 100vh;
+    background: #0f172a;
+    color: #e5e7eb;
+    padding: 30px;
+}
+
+/* App Container */
+.app {
+    max-width: 1200px;
+    margin: auto;
+    background: #020617;
+    border-radius: 14px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+    border: 1px solid #1e293b;
+}
+
+/* Header */
+.topbar {
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+    padding: 20px;
+    text-align: center;
+}
+
+.topbar h1 {
+    font-size: 24px;
+    color: #38bdf8;
+    letter-spacing: 1px;
+}
+
+/* Layout */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 22px;
+    padding: 24px;
+}
+
+/* Panels */
+.panel {
+    background: #020617;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #1e293b;
+}
+
+.panel h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #a5b4fc;
+}
+
+/* Form */
+.row {
+    margin-bottom: 16px;
+}
+
+.row label {
+    font-size: 13px;
+    margin-bottom: 6px;
+    display: block;
+    color: #94a3b8;
+}
+
+.row input,
+.row select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #020617;
+    border: 1px solid #334155;
+    color: #e5e7eb;
+    outline: none;
+}
+
+.row input:focus,
+.row select:focus {
+    border-color: #38bdf8;
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 10px 14px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: #38bdf8;
+    color: #020617;
+}
+
+.btn.primary:hover {
+    background: #0ea5e9;
+}
+
+.btn.muted {
+    background: #1e293b;
+    color: #e5e7eb;
+}
+
+.btn.muted:hover {
+    background: #334155;
+}
+
+/* Table */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #020617;
+}
+
+th {
+    padding: 12px;
+    text-align: left;
+    font-size: 13px;
+    color: #7dd3fc;
+    border-bottom: 1px solid #1e293b;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #1e293b;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #020617;
+}
+
+/* Action Buttons */
+.actions-cell {
+    display: flex;
+    gap: 8px;
+}
+
+.btn.small {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.btn.edit {
+    background: #22c55e;
+    color: #022c22;
+}
+
+.btn.edit:hover {
+    background: #16a34a;
+}
+
+.btn.danger {
+    background: #ef4444;
+    color: #450a0a;
+}
+
+.btn.danger:hover {
+    background: #dc2626;
+}
+
+/* Alerts */
+.alert {
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.alert.success {
+    background: #022c22;
+    color: #22c55e;
+    border: 1px solid #14532d;
+}
+
+.alert.error {
+    background: #450a0a;
+    color: #f87171;
+    border: 1px solid #7f1d1d;
+}
+
+.alert.fade-out {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
